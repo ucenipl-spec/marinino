@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width",initial-scale=1.0>
+	<title>Анкета на курси програмування</title>
+<style> 
+	body {font-family: arial, sans-serif; max-width: 95%; margin:0 auto; padding: 20 px;}
+	fieldset {margin-bottom: 20px; padding: 20px; border-radius: 8px; border-color: #FFFF00; border-width:7px} 
+	label {display: block; margin: 10px 0 5px;}
+	input, select, textarea{width: 98%; padding: 8px; margin-bottom: 10px;}
+	button {padding: 10px 20px; margin-right: 10px;}
+	legend{color: #FF00FF; font-size: 30px}
+</style>
+</head>
+<body>
+<h1> Анкета для вступу на курси програмування <h1>
+	<form action="https://httpbin.org/post" method="POST">
+		<fieldset>
+			<legend>Особисті данні</legend>
+			<div>
+				<label>ПІБ</label>
+			<input type="text" name="name" id="name" required=""placeholder="ПІБ">	
+			</div>
+			<div>
+				<label>Email</label>
+			<input type="Email" name="Email" id="email" required=""placeholder="example@mail.ru">	
+			</div>
+			<div>
+				<label> Дата народження </label>
+			<input type="date" name="date" id="date" required=""placeholder="">	
+			</div>
+			<div>
+				<label>Номер телефону</label>
+			<input type="tel" name="tel" id="tel" required=""placeholder="+380">
+
+			</div>
+		</fieldset>
+		<fieldset>
+			<div>
+			<legend>Пароль</legend>
+			<input type="password" name="password1" id="password1" required=""placeholder="Введіть Пароль" minlength="8">
+		</div> 
+		<div>
+			<legend>Підвердждення паролю</legend>
+			<input type="password" name="password2" id="password2" required=""placeholder="Введіть Пароль" minlength="8">
+		</div> 
+		</fieldset>
+	</form>
+</body>
+</html>
